@@ -1,0 +1,30 @@
+{
+  "name": "carbon-registry-smart-contracts",
+  "version": "1.0.0",
+  "description": "Smart contracts for UNDP National Carbon Registry on Hyperledger Besu",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "clean": "rm -rf artifacts cache deployments typechain typechain-types coverage .openzeppelin",
+    "deploy": "hardhat run scripts/deploy.js",
+    "deploy:besu": "hardhat run scripts/deploy.js --network besu"
+  },
+  "keywords": [
+    "carbon-registry",
+    "blockchain",
+    "hyperledger-besu",
+    "smart-contracts",
+    "solidity"
+  ],
+  "author": "UNDP Carbon Registry Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "ethers": "^6.9.0"
+  }
+}
